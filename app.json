@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Plaid Fintech POC",
+    "slug": "expo-plaid-fintech",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "plaidfintech",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.phungnlg.plaidfintech",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used for ID document capture during accreditation.",
+        "NSFaceIDUsageDescription": "Used to unlock your investor wallet."
+      }
+    },
+    "android": {
+      "package": "com.phungnlg.plaidfintech",
+      "permissions": ["CAMERA", "USE_BIOMETRIC", "USE_FINGERPRINT", "INTERNET"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-local-authentication",
+      "expo-web-browser"
+    ]
+  }
+}
